@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/makefun-x-reposts-02/zhaojiaboyi/makefun-x-reposts-02/rank.svg)](https://make.fun/bounty/makefun-x-reposts-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
 [![reward](https://make.fun/badge/makefun-x-reposts-02/zhaojiaboyi/makefun-x-reposts-02/reward.svg)](https://make.fun/bounty/makefun-x-reposts-02?utm_source=github&utm_medium=readme&utm_campaign=makefun-x-reposts-02)
 
-Seven quote posts from @aegis_zhaoby, each quoting a different newest @makefunai post on X and carrying the @makefunai tag plus the play code. The posts are the entry; POSTS.json names them.
+Six quote posts from @aegis_zhaoby, each quoting a different newest @makefunai post on X and carrying the @makefunai tag plus the play code. The posts are the entry; POSTS.json names them.
 
 ## Run it
 
